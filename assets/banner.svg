@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 300" width="1100" height="300">
+<rect width="1100" height="300" rx="24" fill="#f7f5ef"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#19181c">
+<rect x="47" y="42" width="182" height="34" rx="17" fill="#ded3ff" stroke="#19181c" stroke-width="2"/>
+<text x="138" y="65" text-anchor="middle" font-size="16" font-weight="bold" letter-spacing="2">WINDOWS APP</text>
+<text x="43" y="166" font-weight="900" font-size="98" letter-spacing="-6">Django</text>
+<text x="48" y="229" font-size="47" font-weight="bold" letter-spacing="-2">Download Studio</text>
+</g>
+<g stroke="#19181c" stroke-width="5" stroke-linejoin="round">
+<g transform="translate(655 58) rotate(-8 160 95)"><rect width="320" height="190" x="9" y="10" rx="17" fill="#19181c"/><rect width="320" height="190" rx="17" fill="#a18bf8"/><path d="M0 36H320M0 150H320" fill="none"/><path d="M20 18H302M20 170H302" stroke-width="13" stroke-dasharray="18 19"/><path d="M135 61L135 127L192 94Z" fill="#fff"/></g>
+<circle cx="965" cy="202" r="70" fill="#19181c"/><circle cx="959" cy="195" r="70" fill="#ffda39"/><path d="M959 155V209M934 186L959 211L984 186M925 229H993" fill="none" stroke-width="10" stroke-linecap="round"/>
+<path d="M594 57V115M565 86H623M1025 40V76M1007 58H1043" stroke-linecap="round"/></g></svg>
