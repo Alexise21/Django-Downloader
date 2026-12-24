@@ -2,12 +2,12 @@
 
 <div align="center">
 
-**Download video and audio, trim clips, and bring your footage into Premiere Pro or After Effects.**
+**Download video and audio, trim clips and manage your queue on Windows.**
 
 [![Download for Windows](https://img.shields.io/badge/Download_for_Windows-DjangoSetup.exe-ffda39?style=for-the-badge&labelColor=242128)](https://github.com/Alexise21/Django-Downloader/releases/latest/download/DjangoSetup.exe)
 [![Latest release](https://img.shields.io/github/v/release/Alexise21/Django-Downloader?style=for-the-badge&color=b9a5ff&labelColor=242128&label=Latest)](https://github.com/Alexise21/Django-Downloader/releases/latest)
 
-[Installation](#installation) · [Browser extension](#browser-extension) · [Adobe panels](#adobe-panels) · [Updates](#updates) · [Troubleshooting](#troubleshooting)
+[Installation](#installation) · [Browser extension](#browser-extension) · [Updates](#updates) · [Troubleshooting](#troubleshooting)
 
 </div>
 
@@ -15,7 +15,7 @@
 
 1. [Download DjangoSetup.exe](https://github.com/Alexise21/Django-Downloader/releases/latest/download/DjangoSetup.exe) and run it on Windows. **Choose the EXE** on the release page. GitHub’s automatic source archives contain this documentation.
 2. Stay connected to the internet during first setup. The installer prepares a Python environment and checks for FFmpeg and Deno. Allow several minutes for the first installation.
-3. Launch **Django** from the Start menu or desktop. Browser and Adobe integrations are optional.
+3. Launch **Django** from the Start menu or desktop. The browser extension is optional.
 
 ### Your first download
 
@@ -56,22 +56,19 @@ Django uses [yt-dlp](https://github.com/yt-dlp/yt-dlp) for extraction. A website
 
 For enabled sites, the helper sends site cookies to the desktop app on this computer when you send a link. Django tries public access first and can retry with the supplied session. Your account must meet the site’s age, membership and access requirements. Use the app for media you have permission to download.
 
-## Adobe panels
+### Find media in a tab
 
-The **Django Media Library** panel lets you find completed downloads inside Premiere Pro and After Effects. Once connected, it can read the local library while the desktop downloader is closed.
+Pin Django, choose **Enable detection**, review the requested website access and refresh your tab. Play the media and open the extension to filter by audio, video or stream. Choose **Save file** for a direct file or **Django** to open it in the app. Supported players also show a floating download button.
 
-1. Close Premiere Pro and After Effects. In Django, select **Help → Install Adobe panels**.
-2. Restart your editor and open **Window → Extensions → Django Media Library** in a compatible Adobe host.
-3. Click **Connect library** in each editor. The default catalogue is `%USERPROFILE%\.novadm\media_library`.
-4. Hover across a thumbnail to scrub sampled frames. Select the clip to preview it, set marks or import the original downloaded file.
-
-Search by name, save favourites, group footage into collections or open its file location. Keep the original files in place so Adobe can find the media. Hover previews use sampled frames, so check precise cuts in your editor.
+Detection is optional. You can still right-click or choose **Send page to Django** with detection off. Temporary links can expire or contain private access information. Keep them private.
 
 ## Updates
 
 Django checks GitHub Releases shortly after startup and every 24 hours while open. For a manual check, use **Help → Check for updates**.
 
-When a newer version appears, review the release notes, choose **Download update**, save the installer, close Django and run the downloaded EXE. The installer reuses a working installation and replaces changed application files. Your settings and queue live separately in your Windows profile.
+**Upgrading from 2.4.x?** Close Django and run [DjangoSetup.exe](https://github.com/Alexise21/Django-Downloader/releases/latest/download/DjangoSetup.exe) once. Version 2.5.1 fixes the incorrect installer warning in 2.5.0.
+
+For future releases, click **Update available** on the toolbar. Leave Django open and close any dialogs. Django verifies the installer, waits for active downloads to finish, installs changed files and restarts. Settings and the queue stay in your Windows profile.
 
 After a browser helper update, click **Reload** on its extension card and refresh open video tabs. If you loaded an older portable copy, point the browser to the folder shown in Django’s Help menu.
 
@@ -94,9 +91,9 @@ Open the original post, copy its page URL and run **Analyze formats** again. For
 </details>
 
 <details>
-<summary><strong>Conversion fails or Adobe cannot play a clip</strong></summary>
+<summary><strong>Conversion fails or a player cannot open a clip</strong></summary>
 
-Check the FFmpeg path in **Options**. If the error mentions unknown colour primaries, keep the source colour space and re-analyse. For editing compatibility, try **Recommended for Editing**. If only the panel thumbnail is missing, right-click the clip and choose **Rebuild preview**.
+Check the FFmpeg path in **Options**. If the error mentions unknown colour primaries, keep the source colour space and re-analyse. For editing compatibility, try **Recommended for Editing**.
 
 </details>
 
